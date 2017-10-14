@@ -1,0 +1,1 @@
+**Clinical Study**: A research study using human subjects to evaluate biomedical or health-related outcomes. Two types of clinical studies are Interventional studies (or clinical trials) and Observational studies
