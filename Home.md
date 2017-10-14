@@ -2,3 +2,6 @@
 
 **CONTROLLED TRIAL**
  A type of clinical trial in which observations made during the trial are compared to a standard, called the control. The control may be observations of a group of participants in the same trial or observations from outside the trial (for example, from an earlier trial, which is called a historical control).
+
+**CROSS-OVER DESIGN**
+-Describes a clinical trial in which groups of participants receive two or more interventions in a particular order. For example, a two-by-two cross-over design involves two groups of participants. One group receives drug A during the initial phase of the trial, followed by drug B during a later phase. The other group receives drug B during the initial phase, followed by drug A. So during the trial, participants "cross over" to the other drug. All participants receive drug A and drug B at some point during the trial but in a different order, depending on the group to which they are assigned. 
