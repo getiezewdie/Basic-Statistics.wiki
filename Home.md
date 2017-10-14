@@ -12,5 +12,5 @@
 **EXPERIMENTAL ARM**
 - A group of participants that receives the intervention that is the focus of the study. One of several Arm Types.
 
-OPEN LABEL
+**OPEN LABEL**
 - Describes a clinical trial in which masking is not used. This means that all parties involved in the trial know which participants have been assigned which interventions.
